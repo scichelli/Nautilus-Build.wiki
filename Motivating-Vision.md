@@ -1,6 +1,6 @@
 ![XKCD comic: 14 competing standards? Ridiculous! Now there are 15.](http://imgs.xkcd.com/comics/standards.png)
 
-# Why
+## Why
 
 Make, Rake, Fake, Grunt, Gulp, Psake... Aren't there enough of these? So why am I doing this?
 
